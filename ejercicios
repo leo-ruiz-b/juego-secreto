@@ -1,0 +1,230 @@
+function holaMundo() {
+  console.log("Hola Mundo");
+}
+holaMundo();
+
+function NombreUsuario () {
+  let nombre=prompt("Como te llamas");
+  console.log(`¡Hola,${nombre}!`);
+}
+NombreUsuario();
+
+function doble(numero) {
+  return numero * 2;
+}
+const entrada = prompt("Ingresa un número");
+const numero = Number(entrada);
+console.log(doble(numero));
+
+function promedio(num1, num2, num3) {
+  return (num1 + num2 + num3) / 3;
+}
+const n1 = Number(prompt("Ingresa el primer número"));
+const n2 = Number(prompt("Ingresa el segundo número"));
+const n3 = Number(prompt("Ingresa el tercer número"));
+console.log(`El promedio es: ${promedio(n1, n2, n3)}`);
+
+function numeroMayor(nm1, nm2) {
+  if (nm1 > nm2) {
+    return nm1;
+  } else {
+    return nm2;
+  }
+}
+const nm1 = Number(prompt("Elige el número 1"));
+const nm2 = Number(prompt("Elige el número 2"));
+console.log(`El número mayor es ${numeroMayor(nm1, nm2)}`);
+
+function numeroMultiplicado(numeroMulti) {
+  return numeroMulti * numeroMulti;
+}
+const numeroMulti = Number(prompt("Elige un número a multiplicar"));
+const resultadoMulti = numeroMultiplicado(numeroMulti);
+console.log(`La multiplicación de ${numeroMulti} por sí mismo es igual a ${resultadoMulti}`);
+
+// --- Código de práctica: Calcular IMC ---
+// Esta función recibe el peso y la altura de una persona y devuelve su IMC (Índice de Masa Corporal).
+function calcularIMC(peso, altura) {
+  peso= Number(prompt("Ingresa tu peso en KG"));
+  altura= Number(prompt("Ingresa tu altura en metros"));
+  const imc = calcularIMC(peso, altura);  
+      return peso / (altura * altura);
+}
+
+//FACTOREAR UN NUMERO
+
+//Crea una función que calcule el valor del factorial de un número pasado como parámetro.
+function calcularFactorial(numero) { // Define la función que recibe un número como parámetro
+    if (numero < 0) { // Verifica si el número es negativo
+        return "No se puede calcular el factorial de un número negativo."; // Si es negativo, retorna un mensaje de error
+    }
+    let factorial = 1; // Inicializa la variable factorial en 1 (el factorial de 0 es 1)
+    for (let i = 1; i <= numero; i++) { // Bucle que va desde 1 hasta el número dado (incluido)
+        factorial *= i; // Multiplica el valor actual de factorial por i y lo guarda en factorial
+    }
+    return factorial; // Devuelve el resultado final del factorial
+}
+// Ejemplo de uso de la función calcularFactorial
+// Número para calcular el factorial   (let numero = x puedes cambiarlo por el número que quieras, lo borro para que no salga error )
+console.log(`El factorial de ${numero} es: ${calcularFactorial(numero)}`); // Muestra el resultado en la consola
+// Crea una función que calcule el valor del factorial de un número pasado como parámetro.
+function calcularFactorial(numero) {
+    if (numero < 0) {
+        return "No se puede calcular el factorial de un número negativo.";
+    }
+    let factorial = 1;
+    for (let i = 1; i <= numero; i++) {
+        factorial *= i;
+    }
+    return factorial;
+}
+
+
+//Convertir valor en dolar a pesos argentinos
+function convertirPesoADolar(peso) {
+    const tipoDeCambio = 1.292; // Tipo de cambio ficticio, puedes cambiarlo por el actual
+    return peso / tipoDeCambio;
+}
+
+// Ejemplo usando prompt para pedir el valor en pesos al usuario
+let pesos = Number(prompt("Ingresa la cantidad de pesos argentinos:")); // Pide al usuario la cantidad de pesos y la convierte a número
+let dolares = convertirPesoADolar(pesos); // Llama a la función para convertir pesos a dólares
+console.log(`$${pesos} pesos argentinos equivalen a $${dolares.toFixed(2)} dólares.`); // Muestra el resultado en consola con dos decimales
+
+let altura = Number(prompt("Ingresa la altura de la sala:")); // Pide la altura de la sala y la convierte a número
+let anchura = Number(prompt("Ingresa la anchura de la sala:")); // Pide la anchura de la sala y la convierte a número
+
+function calcularAreaYPerimetro(altura, anchura) { // Define una función para calcular área y perímetro
+  const area = altura * anchura; // Calcula el área multiplicando altura por anchura
+  const perimetro = 2 * (altura + anchura); // Calcula el perímetro sumando los lados y multiplicando por 2
+  return { area, perimetro }; // Devuelve un objeto con área y perímetro
+}
+
+let resultado = calcularAreaYPerimetro(altura, anchura); // Llama a la función con los valores ingresados
+console.log(`El área de la sala es: ${resultado.area}`); // Muestra el área en consola
+console.log(`El perímetro de la sala es: ${resultado.perimetro}`); // Muestra el perímetro en consola
+
+// Crea una función que muestre en pantalla el área y el perímetro de una sala circular, utilizando su radio que se proporcionará como parámetro. Considera Pi 3,14.
+function calcularAreaYPerimetroCirculo(radio) {
+  const pi = 3.14; // Valor de Pi
+  const area = pi * radio * radio; // Área del círculo: π * r²
+  const perimetro = 2 * pi * radio; // Perímetro del círculo: 2 * π * r
+  return { area, perimetro }; // Devuelve un objeto con área y perímetro
+}
+
+const radio = Number(prompt("Ingresa el radio de la sala circular:")); // Solicita al usuario el radio de la sala circular y lo convierte a número
+const resultadoCirculo = calcularAreaYPerimetroCirculo(radio); // Llama a la función para calcular área y perímetro del círculo usando el radio ingresado
+console.log(`El área de la sala circular es: ${resultadoCirculo.area}`); // Muestra en consola el área calculada del círculo
+console.log(`El perímetro de la sala circular es: ${resultadoCirculo.perimetro}`); // Muestra en consola el perímetro calculado del círculo
+
+
+//EJEMPLO ARRAY
+
+let miembrosDivinas = []
+
+miembrosDivinas.push("facu");
+miembrosDivinas.push("leon");
+miembrosDivinas.push("leo");
+miembrosDivinas.push("mati");
+miembrosDivinas.push("nigga");
+miembrosDivinas.length = 5;
+
+console.log(miembrosDivinas); // Muestra el array completo
+console.log(miembrosDivinas[0]); // Muestra el primer elemento del array
+console.log(miembrosDivinas[1]); // Muestra el segundo elemento del array
+console.log(miembrosDivinas[2]); // Muestra el tercer elemento del array
+console.log(miembrosDivinas[3]); // Muestra el cuarto elemento del array
+console.log(miembrosDivinas[4]); // Muestra el quinto elemento del array  
+
+
+
+let listaGenerica = []
+
+let lenguajesDeProgramacion = [];
+lenguajesDeProgramacion.push("Java", "Ruby", "GoLang", "Javascript", "C", "C++", "Kotlin", "Python");
+
+function mostrarLenguajes() {
+    console.log("Lenguajes de programación:");
+    console.log(lenguajesDeProgramacion[0])
+    console.log(lenguajesDeProgramacion[1])
+    console.log(lenguajesDeProgramacion[2])
+    console.log(lenguajesDeProgramacion[3])
+    console.log(lenguajesDeProgramacion[4])
+    console.log(lenguajesDeProgramacion[5])
+    console.log(lenguajesDeProgramacion[6])
+    console.log(lenguajesDeProgramacion[7])
+    
+    console.log("Cantidad de lenguajes de programación:");
+    console.log(lenguajesDeProgramacion.length);
+
+}
+mostrarLenguajes();
+
+
+// COMO HACER UN ARRAY INVERSO
+function invertirOrdenLista() {
+    console.log("Lenguajes de programación en orden inverso:"); // Mensaje inicial
+    for (let i = lenguajesDeProgramacion.length - 1; i >= 0; i--) { // Empieza desde el último índice y va hasta 0
+        console.log(lenguajesDeProgramacion[i]); // Muestra el elemento actual en la consola
+    }
+}
+
+invertirOrdenLista(); // Llama a la función para mostrar los lenguajes en orden inverso
+
+
+// 6. Crea una función que calcule el promedio de los elementos en una lista de números.
+let listaDeNumeros = [10, 20, 30, 40, 50]; // Ejemplo de lista de números
+
+// Calcular la suma de los elementos
+let sumaDeNumeros = 10 + 20 + 30 + 40 + 50; // esto funciona pero es manual
+
+// Mejor hacerlo automático con reduce:
+sumaDeNumeros = listaDeNumeros.reduce((acumulador, numero) => acumulador + numero, 0);
+
+let cantidadDeNumeros = listaDeNumeros.length; // Cantidad de números en la lista
+let promedio = sumaDeNumeros / cantidadDeNumeros; // Cálculo del promedio
+
+console.log(`El promedio de los números en la lista es: ${promedio}`); // Muestra el promedio en la consola
+
+//7. Crea una función que muestre en la consola el número más grande y el número más pequeño en una lista.
+function mostrarMayorYMenor(lista) {
+    let numeroMayor = Math.max(...lista); // Encuentra el número más grande usando Math.max y el operador spread
+    let numeroMenor = Math.min(...lista); // Encuentra el número más pequeño usando Math.min y el operador spread
+}
+//8 Crea una función que devuelva la suma de todos los elementos en una lista.
+function sumarElementos(lista) {
+    return lista.reduce((acumulador, numero) => acumulador + numero, 0); // Usa reduce para sumar todos los elementos de la lista
+}
+// 9.Crea una función que devuelva la posición en la lista donde se encuentra un elemento pasado como parámetro, o -1 si no existe en la lista.
+function encontrarPosicion(lista, elemento) {
+    return lista.indexOf(elemento); // Usa indexOf para encontrar la posición del elemento en la lista
+} // Ejemplo de uso de las funciones
+let numeros = [5, 3, 8, 1, 4];  // Lista de números para probar las funciones
+mostrarMayorYMenor(numeros);  // Llama a la función para mostrar el número más grande y el más pequeño
+let sumaTotal = sumarElementos(numeros); // Llama a la función para sumar los elementos
+console.log(`La suma de todos los elementos es: ${sumaTotal}`); // Muestra la suma en la consola
+let posicion = encontrarPosicion(numeros, 8); // Busca la posición del número 8 en la lista
+console.log(`La posición del número 8 en la lista es: ${posicion}`); // Muestra la posición en la consola
+posicion = encontrarPosicion(numeros, 10); // Busca la posición del número 10 en la lista (no existe)
+console.log(`La posición del número 10 en la lista es: ${posicion}`); // Muestra -1 ya que no existe en la lista
+
+
+// 10.Crea una función que reciba dos listas de números del mismo tamaño y devuelva una nueva lista con la suma de los elementos uno a uno.
+function sumarListas(lista1, lista2) {
+    if (lista1.length !== lista2.length) {
+        return "Las listas deben tener el mismo tamaño."; // Verifica que las listas tengan el mismo tamaño
+    }
+  }
+
+  // 11.Crea una función que reciba una lista de números y devuelva una nueva lista con el cuadrado de cada número.
+  function elevarAlCuadrado(lista) {
+    return lista.map(numero => numero * numero); // Usa map para crear una nueva lista con el cuadrado de cada número
+  
+      }
+  // Ejemplo de uso de la función elevarAlCuadrado
+  let numerosOriginales = [1, 2, 3, 4, 5]; // Lista original de números
+  let numerosAlCuadrado = elevarAlCuadrado(numerosOriginales); // Llama a la función para elevar al cuadrado
+  console.log(`Números originales: ${numerosOriginales}`);  // Muestra la lista original
+  console.log(`Números al cuadrado: ${numerosAlCuadrado}`); // Muestra la lista con los números al cuadrado   
+
+  
